@@ -1,5 +1,5 @@
 Watir Drops has 3 basic components
- 1. Element definitions --> These are always instances of Watir::Element classes
+ 1. Element definitions --> These evaluate to instances of Watir::Element classes
  2. Page location definition
  3. Action methods for the page
 
