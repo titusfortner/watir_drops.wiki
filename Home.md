@@ -1,10 +1,10 @@
-Watir Drops is a simple, flexible and powerful Page Object gem designed to fully utilize Watir.
+Watir Drops is designed to be a simple, flexible and powerful Page Object gem for use with Watir.
 
-It was created because existing gems are either overly complex (ahem [Watirmark](https://github.com/convio/watirmark)), or create an entirely new DSL for modeling pages. This gem is designed to provide conveniences and structure to provide easy access to the full power of Watir, not to obfuscate or dilute it.
+It was created because existing gems are either overly complex (ahem [Watirmark](https://github.com/convio/watirmark)), or create an entirely new DSL for modeling pages. Watir Drops aims to merely provide structure and convenience methods to allow easy access to the power of Watir without obfuscating or diluting it.
 
 The priorities for this project are, in order:
- 1. Ease of basic usage 
- 2. Ease of continuing to advanced usage 
+ 1. Allow beginners to quickly get up and running with Watir
+ 2. Allow users to easily transition to more advanced usage of Watir
  3. Flexibility 
  4. Power
 
