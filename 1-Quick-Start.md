@@ -27,6 +27,7 @@ end
 ```
 Access them in your code like this (RSpec example):
 ```Ruby
+require 'watir_session'
 WatirSession.start
 describe "Login Page" do
   before(:each) { WatirSession.before_each }
