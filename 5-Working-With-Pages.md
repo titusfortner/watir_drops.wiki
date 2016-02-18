@@ -4,19 +4,16 @@ There are 3 basic ways to access a Watir Drops Page Object.
  2. `LoginPage.visit`
  3. `LoginPage.use`
 
-You can use any of these methods procedurally or the last two functionally.
-
-Procedurally:
+Procedurally (`visit` or `new`):
 ```Ruby
 landing_page = LandingPage.visit
 landing_page.log_in.click
 
-login_page = LoginPage.use
+login_page = LoginPage.new
 login_page.fill_form(user)
 ```
-Procedurally, `LoginPage.new` and `LoginPage.use` behave the same way
 
-Functionally:
+Functionally (`visit` or `use`):
 ```Ruby
 LandingPage.visit do |landing_page|
   landing_page.log_in.click
