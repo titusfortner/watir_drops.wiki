@@ -15,7 +15,7 @@ class Foo < WatirDrops::PageObject
   end
 end
 ```
-This can be leveraged to accomplish some automatic form filling.
+This can be leveraged to accomplish some automatic form filling. This currently works with multiple data objects, but WatirModel is preferred.
 ```Ruby
 class UserModel < WatirModel
   key(:username) { 'Fred Johnson' }
