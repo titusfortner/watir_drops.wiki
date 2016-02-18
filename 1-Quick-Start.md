@@ -18,25 +18,18 @@ class LoginPage < WatirDrops::PageObject
   end
 end
 ```
-Create the WatirModel that will store the data you need:
-```Ruby
-class UserModel < WatirModel
-  key(:username) { 'Fred Johnson' }
-  key(:password) { 'Password123' }
-end
-```
+
 Access them in your code like this (RSpec example):
 ```Ruby
-require 'watir_session'
-WatirSession.start
 describe "Login Page" do
   before(:each) { WatirSession.before_each }
-  after(:each) { WatirSession.after_each }
 
   it 'can log in' do
-    user = UserModel.new
-    LoginPage.visit.login(user)
-    expect(LoginPage.use.submit_login).to not be_present
+    WatirDrops::PageObject.browser = Watir::Browser.new
+    login_page = LoginPage.visit
+    login_page.login(username: 'Jonny',
+                     password: 'Appleseed')
+    expect(login_page.submit_login).to not be_present
   end
 end
 ```
