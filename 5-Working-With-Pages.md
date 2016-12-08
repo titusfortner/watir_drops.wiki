@@ -20,6 +20,6 @@ LandingPage.visit do |landing_page|
 end
 
 LoginPage.use do |login_page|
-  login_page.fill_form(user
+  login_page.fill_form(user)
 end
 ```
