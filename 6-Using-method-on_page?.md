@@ -10,11 +10,11 @@ If we add a symbol `required:true` into `page_url` or element definition,  or if
 
 
 
-`PageRequired.visit` will automatically verify the correctness of url, title and  presents of required elements for the current page. If verification fails, an exception: `Selenium::WebDriver::Error::WebDriverError` will be raised. 
+`PageRequired.visit` will automatically verify the correctness of url, title and  presents of required elements for the target page. If verification fails, an exception: `Selenium::WebDriver::Error::WebDriverError` will be raised. 
 
 
 
-This happens since visit automatically calls an instance method _on_page?_ to verify the correctness of page if any component is ‘required’ to be verified.
+This happens since `visit` automatically calls an instance method `on_page?` to verify the correctness of page if any component is ‘required’ to be verified.
 
 We can also call `PageRequired.new.on_page?` directly, which will simply return the verification result `true` or `false`. 
 
