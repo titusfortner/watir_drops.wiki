@@ -8,7 +8,11 @@ If we add a symbol `required:true` into `page_url` or element definition,  or if
     end
 ```
 
+
+
 `PageRequired.visit` will automatically verify the correctness of url, title and  presents of required elements for the current page. If verification fails, an exception: `Selenium::WebDriver::Error::WebDriverError` will be raised. 
+
+
 
 This happens since visit automatically calls an instance method _on_page?_ to verify the correctness of page if any component is ‘required’ to be verified.
 
@@ -22,5 +26,6 @@ However,  if a page is defined, but nothing is required to be verified like foll
       element(:search) { browser.text_field(id: 'lst-ib') }
     end
 ```
+
 
 `NoneRequired.visit` will not verify anything and `NoneRequired.new.on_page?` will throw an exception since you are asking verification but nothing is verifiable!
