@@ -1,10 +1,12 @@
-If we add a symbol _required:true_ into _page_url_ or element definition,  or if we use the method _page_title_ like the following:
+If we add a symbol `required:true` into `page_url` or element definition,  or if we use the method _page_title_ like the following:
 
+    ```Ruby
     class PageRequired < WatirDrops::PageObject
       page_url (required: true) { 'https://www.google.ca/?gws_rd=ssl' }
       page_title { 'Google' }
       element(:search, required : true) { browser.text_field(id: 'lst-ib') }
     end
+```
 
 _PageRequired.visit_ will automatically verify the correctness of url, title and  presents of required elements for the current page. If verification fails, an exception: _Selenium::WebDriver::Error::WebDriverError_ will be raised. 
 
