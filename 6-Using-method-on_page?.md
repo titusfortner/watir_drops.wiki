@@ -1,6 +1,6 @@
 If we add a symbol `required:true` into `page_url` or element definition,  or if we use the method _page_title_ like the following:
 
-    ```Ruby
+```Ruby
     class PageRequired < WatirDrops::PageObject
       page_url (required: true) { 'https://www.google.ca/?gws_rd=ssl' }
       page_title { 'Google' }
@@ -8,7 +8,7 @@ If we add a symbol `required:true` into `page_url` or element definition,  or if
     end
 ```
 
-_PageRequired.visit_ will automatically verify the correctness of url, title and  presents of required elements for the current page. If verification fails, an exception: _Selenium::WebDriver::Error::WebDriverError_ will be raised. 
+`PageRequired.visit` will automatically verify the correctness of url, title and  presents of required elements for the current page. If verification fails, an exception: _Selenium::WebDriver::Error::WebDriverError_ will be raised. 
 
 This happens since visit automatically calls an instance method _on_page?_ to verify the correctness of page if any component is ‘required’ to be verified.
 
