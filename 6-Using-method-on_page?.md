@@ -28,4 +28,4 @@ However,  if a page is defined, but nothing is required to be verified like foll
 ```
 
 
-`NoneRequired.visit` will not verify anything and `NoneRequired.new.on_page?` will throw an exception since you are asking verification but nothing is verifiable!
+`NoneRequired.visit` will not verify anything and `NoneRequired.new.on_page?` will throw an exception since user is asking for verification but nothing is verifiable!
