@@ -10,7 +10,7 @@ To navigate: `LoginPage.visit`
 Just like with elements, we can pass in a parameter to navigate to a specific instance of a page object:
 ```Ruby
 class UserPage < WatirDrops::PageObject
-  page_url { "http://example.com/user/#{id}" }
+  page_url { |id| "http://example.com/user/#{id}" }
 end
 ```
 This allows you to access different elements by passing in parameters along with the name of the element. So `UserPage.visit(10)` is the same as `browser.goto("http://example.com/user/10)"`
