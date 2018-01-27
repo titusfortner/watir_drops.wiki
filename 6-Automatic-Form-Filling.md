@@ -11,7 +11,7 @@ To fill a form, simply use the `#fill_form` method:
 ```Ruby
 LoginPage.visit.fill_form {username: 'John', password: 'password'}
 ```
-This method supports any object that can be converted with `#to_h`, but it is recommended to use [`Watir Model`](http://github.com/titusfortner/watir_model).
+This method supports any object that can be converted to a Hash with `#to_h`, but it is recommended to use [`Watir Model`](http://github.com/titusfortner/watir_model).
 
 The only requirement is that the name of the keys match the name of the elements:
 ```Ruby
