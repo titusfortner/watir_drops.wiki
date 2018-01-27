@@ -23,3 +23,5 @@ LoginPage.submit_form(user)
 HomePage.new.valid?(user).to eq true
 ```
 
+### TO DO: ADD EXAMPLE
+Additionally, WatirDrops can generate a WatirModel instance from data on the page using `#build`
