@@ -1,4 +1,4 @@
-If we add a symbol `required:true` into `page_url` or element definition,  or if we use the method `page_title` like the following:
+Watir Drops will verify you are on the correct page if you add a keyword `required:true` into `#self.page_url`, `#self.element` or by creating a `#self.page_title` method like the following:
 
 ```Ruby
     class PageRequired < WatirDrops::PageObject
@@ -8,17 +8,13 @@ If we add a symbol `required:true` into `page_url` or element definition,  or if
     end
 ```
 
+`PageRequired.visit` will automatically verify the correctness of url, title and presence of required elements for the target page. If verification fails, an exception: `Selenium::WebDriver::Error::WebDriverError` will be raised. 
 
-
-`PageRequired.visit` will automatically verify the correctness of url, title and  presents of required elements for the target page. If verification fails, an exception: `Selenium::WebDriver::Error::WebDriverError` will be raised. 
-
-
-
-This happens since `visit` automatically calls an instance method `on_page?` to verify the correctness of page if any component is ‘required’ to be verified.
+This happens since `visit` automatically calls an instance method `#on_page?` to verify the correctness of page if any component is ‘required’ to be verified.
 
 We can also call `PageRequired.new.on_page?` directly, which will simply return the verification result `true` or `false`. 
 
-However,  if a page is defined, but nothing is required to be verified like following: 
+However, if a page is defined, but nothing is required to be verified like following: 
 
 ```Ruby
     class NoneRequired < WatirDrops::PageObject
@@ -26,6 +22,5 @@ However,  if a page is defined, but nothing is required to be verified like foll
       element(:search) { browser.text_field(id: 'lst-ib') }
     end
 ```
-
 
 `NoneRequired.visit` will not verify anything and `NoneRequired.new.on_page?` will throw an exception since user is asking for verification but nothing is verifiable!
