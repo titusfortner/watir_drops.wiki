@@ -1,6 +1,6 @@
 Similar to Form Validation, Watir Drops provides a convenience method `#valid?` to automatically ensure the values of data stored in a hash convertible object are equal to the values of the correspondingly named elements on the page.
 
-To use this feature, ensure that on any page that requires validating data, you explicitly include the ElementValidation module:
+To use this feature, ensure that on any page that requires validating data, you explicitly include the `DataValidation` module:
 
 
 ```Ruby
@@ -10,7 +10,7 @@ class UserModel < WatirModel
 end
 
 class HomePage < WatirDrops::PageObject
-  include WatirDrops::ElementValidation
+  include WatirDrops::DataValidation
 
   element(:username) { browser.div(id: 'current_user) } 
 end
